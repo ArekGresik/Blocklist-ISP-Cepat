@@ -1,0 +1,14 @@
+# Blocklist Khusus untuk Kinerja Cepat (Format Hosts)
+# Dibuat oleh [LTI]
+
+# Contoh Domain Telemetri yang Agresif:
+0.0.0.0 client-telemetry.roblox.com
+0.0.0.0 data.microsoft.com
+0.0.0.0 device-metrics-us-2.amazon.com
+
+# Contoh Domain Phishing Khusus (dari temuan log):
+0.0.0.0 bank-login-palsu.xyz
+0.0.0.0 promo-menang-hadiah.net
+
+# Domain Iklan yang Sangat Mengganggu (Jika ada temuan baru):
+0.0.0.0 new-ad-network.co
